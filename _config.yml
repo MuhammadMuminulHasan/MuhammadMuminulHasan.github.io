@@ -1,5 +1,5 @@
-title: GDM-UI-based LightDM Greeter
-description: A GDM-style login screen (greeter) for LightDM on Linux, with a welcome screen, vertical clock, wallpaper colours and live-preview settings. Installs as .deb or .rpm.
+title: Muhammad Muminul Hasan
+description: Open-source Linux projects by Muhammad Muminul Hasan, including the GDM-UI-based LightDM Greeter.
 theme: jekyll-theme-minimal
 plugins:
   - jekyll-sitemap
